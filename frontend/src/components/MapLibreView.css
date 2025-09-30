@@ -1,0 +1,74 @@
+.maplibre-view {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+.maplibre-view h4 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.map-description {
+  color: #7f8c8d;
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.maplibre-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 15px;
+  font-size: 12px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 4px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.legend-color {
+  width: 20px;
+  height: 3px;
+  border-radius: 2px;
+}
+
+.map-placeholder {
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #f8f9fa;
+  border: 1px solid #e1e8ed;
+  border-radius: 4px;
+  color: #7f8c8d;
+  text-align: center;
+}
+
+.map-placeholder h4 {
+  color: #95a5a6;
+  margin-bottom: 10px;
+}
+
+/* MapLibre GL specific styles */
+.maplibre-map {
+  border-radius: 4px;
+  border: 1px solid #e1e8ed;
+}
+
+@media (max-width: 768px) {
+  .maplibre-legend {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
